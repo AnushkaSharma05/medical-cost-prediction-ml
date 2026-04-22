@@ -6,6 +6,37 @@ Predict individual medical insurance costs using machine learning regression mod
 
 ---
 
+## ❓ Problem Statement
+
+**What Problem?** Insurance companies need to accurately predict individual medical costs based on patient demographics and health factors to optimize pricing, risk assessment, and resource allocation.
+
+**Challenge:** Build a regression model to predict continuous medical cost values with high accuracy using patient data (age, BMI, smoker status, region, family size, sex).
+
+---
+
+## 🎯 Solution & Results
+
+**What Model?** Trained & compared 6 regression models using scikit-learn:
+- Linear Regression, Lasso, Ridge, ElasticNet, LassoCV, RidgeCV with hyperparameter tuning (GridSearchCV)
+
+**What Result?** 
+- **Best Model:** Linear Regression  
+- **R² Score:** 0.7673 (explains 76.73% of medical cost variance)
+- **Mean Absolute Error:** $4,243.65 per prediction
+- **Dataset:** 1,338 insurance records, 75-25 train-test split
+
+---
+
+## ⚙️ Workflow
+
+1. **Data Cleaning** - Handle missing values, remove duplicates, categorical encoding (one-hot encoding for sex & region)
+2. **EDA** - Exploratory analysis with correlation plots, distributions, relationship visualizations
+3. **Feature Engineering** - Select numeric features, standardize using StandardScaler (Z-score normalization)
+4. **Model Training** - Train 6 regression models on preprocessed data
+5. **Evaluation** - Compare models using R², MAE, MSE metrics; identify best performer
+
+---
+
 ## 🤖 Machine Learning
 
 **Supervised Learning Approach:** Regression analysis to predict continuous medical cost values based on patient demographics and health factors. Uses exploratory data analysis (EDA), feature engineering, and model evaluation with multiple regression techniques.
@@ -56,10 +87,6 @@ Predict individual medical insurance costs using machine learning regression mod
 5. Model Training & Evaluation
 6. Hyperparameter Tuning (GridSearchCV)
 
-**Installation:**
-```bash
-pip install -r requirements.txt
-```
 
 ---
 
